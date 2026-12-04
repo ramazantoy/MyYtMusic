@@ -5,9 +5,6 @@ namespace MyYtMusic;
 
 public partial class App : Application
 {
-    const string MutexName = "MyYtMusic.SingleInstance.Mutex";
-    const string ShowEventName = "MyYtMusic.SingleInstance.Show";
-
     Mutex? _mutex;
     EventWaitHandle? _showEvent;
     MainWindow? _main;
@@ -15,17 +12,20 @@ public partial class App : Application
     protected override void OnStartup(StartupEventArgs e)
     {
         base.OnStartup(e);
+        AppPaths.Init(e.Args);
+        var mutexName = AppPaths.InstanceKey + ".SingleInstance.Mutex";
+        var showEventName = AppPaths.InstanceKey + ".SingleInstance.Show";
 
-        _mutex = new Mutex(true, MutexName, out bool first);
+        _mutex = new Mutex(true, mutexName, out bool first);
         if (!first)
         {
             // Zaten açık: var olan pencereyi öne getir ve çık
-            try { EventWaitHandle.OpenExisting(ShowEventName).Set(); } catch { }
+            try { EventWaitHandle.OpenExisting(showEventName).Set(); } catch { }
             Shutdown();
             return;
         }
 
-        _showEvent = new EventWaitHandle(false, EventResetMode.AutoReset, ShowEventName);
+        _showEvent = new EventWaitHandle(false, EventResetMode.AutoReset, showEventName);
         var listener = new Thread(() =>
         {
             while (_showEvent.WaitOne())

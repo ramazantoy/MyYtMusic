@@ -205,7 +205,7 @@ public partial class MainWindow : Window
     {
         try
         {
-            var dataDir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "MyYtMusic", "Profile");
+            var dataDir = AppPaths.WebDataDir;
             var options = new CoreWebView2EnvironmentOptions("--autoplay-policy=no-user-gesture-required");
             var env = await CoreWebView2Environment.CreateAsync(null, dataDir, options);
             await Web.EnsureCoreWebView2Async(env);

@@ -18,8 +18,7 @@ public sealed class AppSettings
     public double WindowHeight { get; set; } = 800;
     public bool WindowMaximized { get; set; }
 
-    public static string AppDataDir { get; } =
-        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "MyYtMusic");
+    public static string AppDataDir => AppPaths.SettingsDir;
 
     static string FilePath => Path.Combine(AppDataDir, "settings.json");
 

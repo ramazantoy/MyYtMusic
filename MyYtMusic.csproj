@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>MyYtMusic</AssemblyName>
+    <RootNamespace>MyYtMusic</RootNamespace>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <Version>0.1.0</Version>
+    <Product>YouTube Music</Product>
+    <AssemblyTitle>YouTube Music</AssemblyTitle>
+    <PublishReferencesDocumentationFiles>false</PublishReferencesDocumentationFiles>
+    <Description>YouTube Music için hafif masaüstü istemcisi</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- WPF ile çakışmasın diye WinForms türleri tam adla kullanılıyor -->
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\app.ico" />
+    <EmbeddedResource Include="Assets\bridge.js" LogicalName="bridge.js" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DiscordRichPresence" Version="1.6.1.70" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4370.26" />
+  </ItemGroup>
+
+</Project>

@@ -6,6 +6,10 @@ A lightweight Windows desktop client for YouTube Music. It does not bundle Chrom
 engine (Edge) that already ships with Windows, so the app itself is only a few MB. In the window and the
 taskbar it shows up as **YouTube Music**.
 
+## Download
+
+Get `MyYtMusic.exe` from [Releases](https://github.com/ramazantoy/MyYtMusic/releases) and run it. Nothing else to install.
+
 ## Features
 
 - music.youtube.com in its own dark window, signed in with your own account (no ads with Premium)
@@ -39,10 +43,10 @@ Requirements: .NET 10 SDK, WebView2 Runtime (already installed on Windows 10/11)
 dotnet run
 ```
 
-Single-file build (`publish\MyYtMusic.exe`):
+Single-file build that runs without installing .NET (`publish\MyYtMusic.exe`):
 
 ```powershell
-dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -o publish
+dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -p:DebugType=none -o publish
 ```
 
 To regenerate the icon: `powershell -File tools\make-icon.ps1`
@@ -73,6 +77,10 @@ It has no features that break the YouTube Terms of Service, such as downloading 
 YouTube Music için hafif bir Windows masaüstü istemcisi. İçine Chrome gömmez, Windows'un kendi
 WebView2 motorunu (Edge) kullanır; uygulamanın kendisi birkaç MB'tır. Pencerede ve görev çubuğunda
 **YouTube Music** adıyla görünür.
+
+## İndirme
+
+[Releases](https://github.com/ramazantoy/MyYtMusic/releases) sayfasından `MyYtMusic.exe`'yi indirip çalıştır. Başka bir şey kurman gerekmez.
 
 ## Özellikler
 
@@ -107,10 +115,10 @@ Gerekenler: .NET 10 SDK, WebView2 Runtime (Windows 10/11'de zaten kurulu).
 dotnet run
 ```
 
-Tek dosyalık sürüm (`publish\MyYtMusic.exe`):
+.NET kurmadan çalışan tek dosyalık sürüm (`publish\MyYtMusic.exe`):
 
 ```powershell
-dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -o publish
+dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -p:DebugType=none -o publish
 ```
 
 Simgeyi yeniden üretmek için: `powershell -File tools\make-icon.ps1`

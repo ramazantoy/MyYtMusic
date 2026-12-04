@@ -2,8 +2,10 @@
 
 **English** · [Türkçe](#türkçe)
 
+![MyYtMusic](docs/screenshot.png)
+
 A lightweight Windows desktop client for YouTube Music. It does not bundle Chrome: it uses the WebView2
-engine (Edge) that already ships with Windows, so the app itself is only a few MB. In the window and the
+engine (Edge) that already ships with Windows, which keeps it lighter than Electron apps. In the window and the
 taskbar it shows up as **YouTube Music**.
 
 ## Download
@@ -18,6 +20,7 @@ Get `MyYtMusic.exe` from [Releases](https://github.com/ramazantoy/MyYtMusic/rele
 - Keeps playing in the background when you close the window
 - Keyboard media keys
 - Remembers window size and position; only one copy runs at a time
+- Separate profiles side by side, each with its own account: `MyYtMusic.exe --profile work`
 - Ads never reach the window title or Discord
 - External links open in your default browser
 
@@ -60,6 +63,7 @@ To regenerate the icon: `powershell -File tools\make-icon.ps1`
 | `Services/DiscordPresence.cs` | Discord Rich Presence |
 | `Services/TrayIcon.cs` | Tray icon and its menu |
 | `Services/AppSettings.cs` | Settings (`%APPDATA%\MyYtMusic\settings.json`) |
+| `Services/AppPaths.cs` | Settings and session folders per profile |
 
 Your sign-in session is kept in `%LOCALAPPDATA%\MyYtMusic\Profile`.
 
@@ -68,14 +72,20 @@ Your sign-in session is kept in `%LOCALAPPDATA%\MyYtMusic\Profile`.
 An unofficial client made for personal use; it is not affiliated with YouTube or Google.
 It has no features that break the YouTube Terms of Service, such as downloading songs.
 
+## License
+
+[MIT](LICENSE)
+
 ---
 
 # Türkçe
 
 [English](#myytmusic) · **Türkçe**
 
+![MyYtMusic](docs/screenshot.png)
+
 YouTube Music için hafif bir Windows masaüstü istemcisi. İçine Chrome gömmez, Windows'un kendi
-WebView2 motorunu (Edge) kullanır; uygulamanın kendisi birkaç MB'tır. Pencerede ve görev çubuğunda
+WebView2 motorunu (Edge) kullanır; bu yüzden Electron uygulamalarından daha hafiftir. Pencerede ve görev çubuğunda
 **YouTube Music** adıyla görünür.
 
 ## İndirme
@@ -90,6 +100,7 @@ WebView2 motorunu (Edge) kullanır; uygulamanın kendisi birkaç MB'tır. Pencer
 - Pencereyi kapatınca arka planda çalmaya devam eder
 - Klavyedeki medya tuşları
 - Pencere boyutu ve konumu hatırlanır; aynı anda tek kopya çalışır
+- Her biri kendi hesabıyla, yan yana ayrı profiller: `MyYtMusic.exe --profile is`
 - Reklamlar pencere başlığına ve Discord'a yansımaz
 - Dış bağlantılar varsayılan tarayıcında açılır
 
@@ -132,6 +143,7 @@ Simgeyi yeniden üretmek için: `powershell -File tools\make-icon.ps1`
 | `Services/DiscordPresence.cs` | Discord Rich Presence |
 | `Services/TrayIcon.cs` | Görev çubuğu simgesi ve menüsü |
 | `Services/AppSettings.cs` | Ayarlar (`%APPDATA%\MyYtMusic\settings.json`) |
+| `Services/AppPaths.cs` | Profil başına ayar ve oturum klasörleri |
 
 Giriş oturumun `%LOCALAPPDATA%\MyYtMusic\Profile` içinde tutulur.
 
@@ -139,3 +151,7 @@ Giriş oturumun `%LOCALAPPDATA%\MyYtMusic\Profile` içinde tutulur.
 
 Kişisel kullanım için yapılmış, resmi olmayan bir istemcidir; YouTube veya Google ile bağlantısı yoktur.
 Şarkı indirme gibi YouTube kullanım koşullarına aykırı özellikler içermez.
+
+## Lisans
+
+[MIT](LICENSE)

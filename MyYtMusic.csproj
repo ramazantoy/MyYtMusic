@@ -10,7 +10,7 @@
     <AssemblyName>MyYtMusic</AssemblyName>
     <RootNamespace>MyYtMusic</RootNamespace>
     <ApplicationIcon>Assets\app.ico</ApplicationIcon>
-    <Version>0.2.0</Version>
+    <Version>0.2.1</Version>
     <Product>YouTube Music</Product>
     <AssemblyTitle>YouTube Music</AssemblyTitle>
     <PublishReferencesDocumentationFiles>false</PublishReferencesDocumentationFiles>

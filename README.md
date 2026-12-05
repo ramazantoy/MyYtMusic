@@ -24,6 +24,7 @@ Get `MyYtMusic.exe` from [Releases](https://github.com/ramazantoy/MyYtMusic/rele
 - Ads never reach the window title or Discord
 - External links open in your default browser
 
+Settings: the ⚙️ button next to the cast icon at the top of the page.
 Shortcuts: `Ctrl+,` settings · `F5` reload · `F11` full screen · `Alt+←` back.
 Right click on the page → **Uygulama ayarları** (app settings).
 
@@ -33,7 +34,7 @@ Right click on the page → **Uygulama ayarları** (app settings).
    (Discord shows this name in "Listening to …").
 2. Optionally upload an icon under **Rich Presence → Art Assets** (not required, the cover art comes from the song).
 3. Copy the **Application ID** from **General Information**.
-4. In the app press `Ctrl+,` → paste the Application ID → **Kaydet** (Save).
+4. In the app click ⚙️ (or press `Ctrl+,`) → paste the Application ID → **Kaydet** (Save).
 
 The Discord desktop app must be running, and *User Settings → Activity Privacy → Share your detected
 activities with others* must be on.
@@ -104,6 +105,7 @@ WebView2 motorunu (Edge) kullanır; bu yüzden Electron uygulamalarından daha h
 - Reklamlar pencere başlığına ve Discord'a yansımaz
 - Dış bağlantılar varsayılan tarayıcında açılır
 
+Ayarlar: sayfanın üstünde, yayın (cast) simgesinin yanındaki ⚙️ düğmesi.
 Kısayollar: `Ctrl+,` ayarlar · `F5` yenile · `F11` tam ekran · `Alt+←` geri.
 Sayfada sağ tık → **Uygulama ayarları**.
 
@@ -113,7 +115,7 @@ Sayfada sağ tık → **Uygulama ayarları**.
    (Discord'da "… dinliyor" kısmında bu ad görünür).
 2. İstersen **Rich Presence → Art Assets** kısmından simge yükle (zorunlu değil, kapak resmi şarkıdan gelir).
 3. **General Information** sayfasındaki **Application ID**'yi kopyala.
-4. Uygulamada `Ctrl+,` → Application ID'yi yapıştır → **Kaydet**.
+4. Uygulamada ⚙️ düğmesine bas (ya da `Ctrl+,`) → Application ID'yi yapıştır → **Kaydet**.
 
 Discord masaüstü uygulaması açık olmalı. Discord'da *Kullanıcı Ayarları → Etkinlik Gizliliği → Algılanan
 etkinlikleri başkalarıyla paylaş* açık olmalı.

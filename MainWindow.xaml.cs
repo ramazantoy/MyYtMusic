@@ -269,6 +269,11 @@ public partial class MainWindow : Window
         NowPlaying? np;
         try { np = JsonSerializer.Deserialize<NowPlaying>(e.WebMessageAsJson); }
         catch { return; }
+        if (np?.Type == "openSettings")
+        {
+            OpenSettings();
+            return;
+        }
         if (np is not { Type: "state" }) return;
 
         _current = np;
